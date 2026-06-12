@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 212 64" fill="none" role="img" aria-label="Vela">
+  <defs>
+    <linearGradient id="vg" x1="0" y1="0" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7cf5c4"/>
+      <stop offset="1" stop-color="#5b8cff"/>
+    </linearGradient>
+  </defs>
+  <!-- sail / V mark -->
+  <polyline points="14,12 30,50 46,12" stroke="url(#vg)" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="30,50 30,22" stroke="url(#vg)" stroke-width="8.5" stroke-linecap="round" opacity="0.45"/>
+  <!-- wordmark -->
+  <text x="62" y="43" font-family="'Helvetica Neue', Arial, sans-serif" font-size="34" font-weight="800" letter-spacing="7" fill="#eef1f6">VELA</text>
+</svg>

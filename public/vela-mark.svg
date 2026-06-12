@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="Vela mark">
+  <defs>
+    <linearGradient id="vm" x1="12" y1="12" x2="52" y2="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7cf5c4"/>
+      <stop offset="1" stop-color="#5b8cff"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="15" fill="#0a0b0f"/>
+  <polyline points="18,16 32,50 46,16" stroke="url(#vm)" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="32,50 32,26" stroke="url(#vm)" stroke-width="7.5" stroke-linecap="round" opacity="0.45"/>
+</svg>
